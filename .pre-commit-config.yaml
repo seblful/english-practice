@@ -42,7 +42,7 @@ repos:
         exclude: ^(data/content/metadata/(answers_full|rules)\.json|data/manual-review/audit\.json)$
       - id: check-merge-conflict
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.8
+    rev: 0.13.9
     hooks:
       - id: uv-lock
       - id: uv-lock
@@ -62,7 +62,7 @@ repos:
         stages: [manual]
   # Skips itself when there is no workflow to scan, as in a GitLab project.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
   - repo: https://github.com/compilerla/conventional-pre-commit
